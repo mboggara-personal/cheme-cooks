@@ -1,5 +1,7 @@
 {
   "name": "cheme-cooks-git",
   "compatibility_date": "2025-06-01",
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": { "directory": "./docs" }
 }
