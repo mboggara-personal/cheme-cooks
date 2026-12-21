@@ -24,9 +24,9 @@ python3 build.py
 
 This writes `docs/index.html` (the landing page), `docs/cheme/index.html` (the "What is chemical engineering?" explainer, from `cheme.html`), `docs/atlas/index.html` (the atlas, served by GitHub Pages) and `cheme-cooks-atlas.html`. The landing page's map and counts come from `node mklanding.js` (re-run it after adding dishes). Share-preview images (`docs/og-*.png`, used by LinkedIn, X and others) come from `node mkog.js`. After editing any pencil sketch in `landing.html` or `cheme.html`, run `node mksketches.js`: it re-renders the sketches to `docs/sketches/*.webp` (some phone browsers cannot draw the SVG pencil effect) and rebuilds. No dependencies beyond Python 3. Progress (passport, plan, pantry) is stored in the visitor's own browser.
 
-## Licence
+## Copyright
 
-Code: [MIT](LICENSE). Content: [CC BY-NC 4.0](LICENSE-CONTENT.md). Map data and libraries keep their own licences, listed in [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+© 2026 Mohan Boggara. All rights reserved. See [LICENSE](LICENSE). Map data, libraries and fonts keep their own licences; these, the data sources and the caveats are in [DATA-NOTES.md](DATA-NOTES.md).
 
 The map shows India's external boundaries as per the Survey of India, simplified for display and not to scale.
 
