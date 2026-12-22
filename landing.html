@@ -192,15 +192,23 @@ footer{border-top:1px solid var(--rule);padding:24px 0 40px;font-size:13.5px;col
 .themebtn:hover{border-color:var(--ink)}.themebtn .i-moon{display:none}
 :root[data-theme="dark"] .themebtn .i-sun{display:none}:root[data-theme="dark"] .themebtn .i-moon{display:block}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .themebtn .i-sun{display:none}:root:not([data-theme="light"]) .themebtn .i-moon{display:block}}
+
+/* Link home to ekaneka.org (22 Dec 2026) */
+.eka-group{display:flex;align-items:center;gap:12px;min-width:0}
+.eka-home{font:600 11px/1.15 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:inherit;opacity:.62;text-decoration:none;padding:3px 12px 3px 0;border-right:1px solid currentColor;white-space:nowrap}
+.eka-home:hover,.eka-home:focus-visible{opacity:1}
+.eka-home small{display:block;font-weight:400;font-size:10px;letter-spacing:.04em;text-transform:none;opacity:.85}
+@media (max-width:560px){.eka-home small{display:none}.eka-home{padding-right:9px}.eka-group{gap:9px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header class="top">
+  <div class="eka-group"><a class="eka-home" href="https://ekaneka.org" title="All atlases at ekaneka.org">Ekaneka<small>Project N = 1</small></a>
   <a class="brand" href="./">
     <svg width="40" height="40" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#a96c00"/><path d="M13 9h10M15 9v6.5L9.5 25a2.5 2.5 0 0 0 2.2 3.8h12.6a2.5 2.5 0 0 0 2.2-3.8L21 15.5V9" fill="none" stroke="#1b1404" stroke-width="1.8" stroke-linejoin="round"/><path d="M11.5 22h13" stroke="#1b1404" stroke-width="1.6"/></svg>
     <span><b>ChemE Cooks</b><small>INDIAN FOOD ATLAS</small></span>
-  </a>
+  </a></div>
   <nav class="nav" aria-label="Main">
     <a href="#lenses">What's inside</a>
     <a href="#guide">How to use it</a>
@@ -515,7 +523,7 @@ footer{border-top:1px solid var(--rule);padding:24px 0 40px;font-size:13.5px;col
 </main>
 
 <footer>
-  © 2026 Mohan Boggara. All rights reserved. · Map: Survey of India data via DataMeet (CC BY-SA 2.5), state boundaries DataMeet (CC BY 2.5 IN) · <a href="atlas/">Open the atlas</a> · <a href="cheme/">What is chemical engineering?</a>
+  © 2026 Mohan Boggara. All rights reserved. · Map: Survey of India data via DataMeet (CC BY-SA 2.5), state boundaries DataMeet (CC BY 2.5 IN) · <a href="atlas/">Open the atlas</a> · <a href="cheme/">What is chemical engineering?</a> · Part of Project N = 1 at <a href="https://ekaneka.org">ekaneka.org</a>
 <br><span class="privacy">Visits are counted anonymously with GoatCounter: no cookies, no personal data, nothing stored on your device.</span>
 </footer>
 </div>
