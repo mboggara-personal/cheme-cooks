@@ -4,6 +4,7 @@ Version numbers match the published claude.ai artifact versions.
 
 | Version | Date | Changes |
 |---|---|---|
+| v43 | 2026-12-23 | Light mode is now the default on the landing page, atlas and primer (dark is remembered if chosen) |
 | v41 | 2026-12-21 | Copyright: now © 2026 Mohan Boggara, all rights reserved (was MIT code, CC BY-NC 4.0 content). Footers and the landing page's About card say so; licence links removed. Data sources and caveats moved to DATA-NOTES.md. Map credits unchanged |
 | v40 | 2026-11-23 | New home: https://cheme-cooks.ekaneka.org/ (Cloudflare Pages); GitHub Pages copy kept in parallel for now. Official (canonical) and share-preview addresses moved to the new domain. No links to GitHub on any page: licence links now go to opensource.org and creativecommons.org |
 | v39 | 2026-11-11 | Anonymous visit counting with GoatCounter (chemecooks.goatcounter.com) on the landing page, atlas and primer; action counts for dishes opened, cook mode, Cards/Plan/Pantry views, ChemE index, Kids lab and What-is-ChemE links; privacy note in all footers |

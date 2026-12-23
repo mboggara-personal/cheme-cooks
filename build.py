@@ -46,7 +46,7 @@ def swap_sketches(html, cls, name_of):
         alt=(m2.group(1) if m2 else (m.group(1) if m else 'Pencil sketch')).replace('"','&quot;')
         vb=re.search(r'viewBox="0 0 (\d+) (\d+)"',svg); w,h=vb.group(1),vb.group(2)
         rel=prefix_for[0]
-        img=(f'<img class="{cls} skimg" src="{rel}sketches/{name}-dark.webp" data-dark="{rel}sketches/{name}-dark.webp" data-light="{rel}sketches/{name}-light.webp" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">')
+        img=(f'<img class="{cls} skimg" src="{rel}sketches/{name}-light.webp" data-dark="{rel}sketches/{name}-dark.webp" data-light="{rel}sketches/{name}-light.webp" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">')
         out.append(html[pos:i]+img); pos=j
     out.append(html[pos:]); return ''.join(out)
 SKCSS='<style>.skimg{width:100%;height:auto;display:block}</style>\n</head>'
